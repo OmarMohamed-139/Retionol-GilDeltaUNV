@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReNova | أحمد سلامة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #802021;
+            --secondary: #d4a373;
+            --light-bg: #fdfaf7;
+            --dark: #2d2d2d;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--light-bg); color: var(--dark); overflow-x: hidden; }
+        
+        .navbar { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .navbar-brand { color: var(--primary) !important; font-weight: 800; font-size: 1.5rem; }
+        
+        .hero { padding: 100px 0; background: linear-gradient(135deg, #fff 0%, #f7e9e9 100%); }
+        .product-img { max-width: 100%; height: auto; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.15)); border-radius: 20px; }
+        
+        .section-padding { padding: 80px 0; }
+        .badge-custom { background: var(--secondary); color: white; padding: 8px 16px; border-radius: 50px; font-weight: 600; }
+        
+        .nav-pills .nav-link.active { background-color: var(--primary); }
+        .nav-pills .nav-link { color: var(--primary); font-weight: 600; border: 1px solid var(--primary); margin: 5px; }
+        
+        /* تنسيق زرار القائمين على المشروع */
+        .btn-team {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            font-weight: 600;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .btn-team:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .profile-card {
+            background: white; border-radius: 30px; overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid rgba(128, 32, 33, 0.1);
+        }
+        .profile-header { background: var(--primary); color: white; padding: 40px; text-align: center; }
+        .profile-body { padding: 40px; }
+        .contact-link { 
+            display: inline-flex; align-items: center; background: var(--primary); 
+            color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none;
+            font-weight: bold; transition: 0.3s;
+        }
+        .contact-link:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(128, 32, 33, 0.3); color: white; }
+
+        .ingredient-tag {
+            background: white; border: 1px solid #ddd; padding: 5px 15px;
+            border-radius: 20px; display: inline-block; margin: 5px; font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">ReNova</a>
+            <div class="ms-auto">
+                <button class="btn btn-team px-4" data-bs-toggle="modal" data-bs-target="#teamModal">
+                    <i class="fas fa-users me-2"></i> القائمين على المشروع
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="modal fade" id="teamModal" tabindex="-1" aria-labelledby="teamModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="border-radius: 20px; border: none;">
+                <div class="modal-header" style="background: var(--primary); color: white; border-radius: 20px 20px 0 0;">
+                    <h5 class="modal-title" id="teamModalLabel text-center">فريق عمل المشروع</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <ul class="list-group list-group-flush text-end">
+                        <li class="list-group-item">سمية سامح ابراهيم ابراهيم العباسي - 6241453</li>
+                        <li class="list-group-item">ياسمين طارق محمد يسري محمد طنطاوي - 6241159</li>
+                        <li class="list-group-item">هديل الشربيني احمد الشربيني محمد - 6241423</li>
+                        <li class="list-group-item">شهد عماد حمدي حسن مشالي - 6241633</li>
+                        <li class="list-group-item">هنا محمد محمد السعيد قطايه - 6241961</li>
+                        <li class="list-group-item">هنا محمد عبده عبده المرسي - 6241575</li>
+                        <li class="list-group-item">محمد ابراهيم السيد قطبعلي - 62511728</li>
+                        <li class="list-group-item">يوسف محمد صلاح الدين جمال - 6231805</li>
+                        <li class="list-group-item">محمد سميراحمد محمد احمد ابو العز - 6241030</li>
+                        <li class="list-group-item">على محمد ابراهيم محمد عبد العزيز - 6241198</li>
+                        <li class="list-group-item">شيماء محمد مصطفى عوضخليل - 6241232</li>
+                        <li class="list-group-item">علياء عبد المنعم على محمد شعيشع - 6241306</li>
+                        <li class="list-group-item">لوجين خالد زيدان يونسزيدان - 6241536</li>
+                        <li class="list-group-item">أحمد سمير عبد الهادي علي محمود - 6241568</li>
+                        <li class="list-group-item">عبد الرحمن بكر مضان إسماعيل غازي - 6241572</li>
+                        <li class="list-group-item">حبيبة جمال الدين رضا محمد المغازي - 6241587</li>
+                        <li class="list-group-item">ندى محمد عوض الله خفاجي خفاجي - 62511726</li>
+                        <li class="list-group-item">سالي ذكريا السيد عبد النبي محمود - 6211167</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">إغلاق</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge-custom mb-3">ReNova - Renew Your Skin</span>
+                    <h1 class="display-3 fw-bold mb-3" style="color: var(--primary);">Retinol Silicone Gel</h1>
+                    <p class="lead mb-4 text-muted">تركيبة جلدية متطورة مصممة خصيصاً لتحسين مظهر ندبات الحروق والجلد التالف، مع الحفاظ على ترطيب البشرة وإعادة حيويتها.</p>
+                    <div class="d-flex gap-3">
+                        <div class="p-3 bg-white rounded shadow-sm text-center">
+                            <h5 class="mb-0 fw-bold">30 جم</h5>
+                            <small class="text-muted">الوزن الصافي</small>
+                        </div>
+                        <div class="p-3 bg-white rounded shadow-sm text-center">
+                            <h5 class="mb-0 fw-bold">24 شهر</h5>
+                            <small class="text-muted">صلاحية المنتج</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                    <img src="ي رب نخلص2 .jpg.jpeg"  class="product-img" alt="ReNova Gel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="fw-bold">دليل الاستخدام والمعلومات الفنية</h2>
+                <div style="width: 80px; height: 4px; background: var(--secondary); margin: 15px auto;"></div>
+            </div>
+            
+            <div class="col-lg-10 mx-auto">
+                <ul class="nav nav-pills mb-4 justify-content-center" id="pills-tab" role="tablist">
+                    <li class="nav-item"><button class="nav-link active rounded-pill px-4" data-bs-toggle="pill" data-bs-target="#tab1">المكونات</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4" data-bs-toggle="pill" data-bs-target="#tab2">كيف يعمل؟</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4" data-bs-toggle="pill" data-bs-target="#tab3">النتائج</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4" data-bs-toggle="pill" data-bs-target="#tab4">السلامة</button></li>
+                </ul>
+                
+                <div class="tab-content p-4 bg-white shadow-sm rounded-4" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="tab1">
+                        <h4 class="mb-4">المكونات الرئيسية:</h4>
+                        <div class="d-flex flex-wrap">
+                            <span class="ingredient-tag">Purified Water</span>
+                            <span class="ingredient-tag">Encapsulated Retinol</span>
+                            <span class="ingredient-tag">Ceramides</span>
+                            <span class="ingredient-tag">Vitamin E</span>
+                            <span class="ingredient-tag">Panthenol</span>
+                            <span class="ingredient-tag">Dimethicone</span>
+                            <span class="ingredient-tag">Cyclopentasiloxane</span>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab2">
+                        <div class="row g-4 text-start">
+                            <div class="col-md-12">
+                                <p>يعمل <strong>ReNova</strong> من خلال نهج متعدد المهام:</p>
+                                <ul>
+                                    <li><strong>الريتينول:</strong> يحفز تجديد خلايا الجلد وإنتاج الكولاجين.</li>
+                                    <li><strong>السيليكون الطبي:</strong> يشكل طبقة واقية تمنع فقدان الرطوبة وتحمي النسيج.</li>
+                                    <li><strong>السيراميد والبانثينول:</strong> لتهدئة البشرة وإصلاح حاجز الجلد الطبيعي.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="tab3">
+                        <p>تظهر النتائج عادةً خلال <strong>4-8 أسابيع</strong> من الاستخدام المنتظم. ستلاحظ تحسناً في:</p>
+                        <div class="row">
+                            <div class="col-md-6"> نعومة ملمس الجلد</div>
+                            <div class="col-md-6"> تقليل مظهر الندبات</div>
+                            <div class="col-md-6"> توازن رطوبة البشرة</div>
+                            <div class="col-md-6"> مرونة وحيوية الجلد</div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="tab4">
+                        <div class="alert alert-danger border-0">
+                            <strong>تنبيهات هامة:</strong>
+                            <ul class="mb-0 mt-2">
+                                <li>للاستخدام الخارجي فقط، ويجب تجنب وضعه على الجروح المفتوحة.</li>
+                                <li>يمنع استخدامه تماماً أثناء فترة الحمل.</li>
+                                <li>ضرورة استخدام واقي شمس خلال فترة العلاج نهاراً.</li>
+                                <li>في حال حدوث تهيج، يرجى التوقف عن الاستخدام واستشارة المطور.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-me" class="section-padding" style="background: #f0f0f0;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="profile-card text-center">
+                        <div class="profile-header">
+                            <div class="mb-3">
+                                <i class="fas fa-user-graduate fa-4x"></i>
+                            </div>
+                            <h2 class="fw-bold">أحمد سلامة</h2>
+                            <p class="mb-0">مطور منتج ReNova | صيدلة جامعة الدلتا</p>
+                        </div>
+                        <div class="profile-body">
+                            <div class="row text-center mb-4">
+                                <div class="col-md-4">
+                                    <h6 class="text-muted mb-1">المعمل المختص</h6>
+                                    <p class="fw-bold">معامل D20</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="text-muted mb-1">الكلية</h6>
+                                    <p class="fw-bold">كلية الصيدلة</p>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="text-muted mb-1">تاريخ الانتهاء</h6>
+                                    <p class="fw-bold">04 / 2028</p>
+                                </div>
+                            </div>
+                            <p class="text-muted mb-5">
+                                تم تطوير هذا المنتج تحت إشراف أكاديمي وبحثي دقيق، مستهدفين تقديم أفضل رعاية جلدية لمرضى الندبات والحروق بأعلى جودة ممكنة.
+                            </p>
+                            <a href="https://wa.me/201005359161" class="contact-link">
+                                تواصل معي مباشرة: 01005359161
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
